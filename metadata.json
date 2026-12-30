@@ -1,0 +1,6 @@
+{
+  "name": "GHOST-JADEPUFFER // ALL RED operator console",
+  "description": "Offensive red-team operator console with autonomous agent loop, DNS C2 exfiltration, payload library, AES impact workbench, and ransom generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
